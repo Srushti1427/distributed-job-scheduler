@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment Variables & Secrets
+.env
+.env.*
+!.env.example
+
+# Build Outputs
+dist/
+**/dist/
+build/
+*.log
+
+# IDE & System Files
+.DS_Store
+.idea/
+.vscode/
+*.suo
+*.user
